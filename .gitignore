@@ -1,0 +1,7 @@
+node_modules/
+.cache/
+imagenes_video/
+sounds/
+videolook.png
+out/*
+!out/bncheck-intro-video.mp4
