@@ -7,7 +7,9 @@
     "preview": "remotion preview src/index.ts",
     "still": "remotion still src/index.ts BncheckSaasVideo out/preview.png --frame=1440",
     "render": "remotion render src/index.ts BncheckSaasVideo out/bncheck-intro-video.mp4",
-    "render:fast": "remotion render src/index.ts BncheckSaasVideo out/bncheck-intro-video.mp4 --concurrency=2 --jpeg-quality=80"
+    "render:fast": "remotion render src/index.ts BncheckSaasVideo out/bncheck-intro-video.mp4 --concurrency=2 --jpeg-quality=80",
+    "render:reel": "remotion render src/index.ts ReelCheckIn out/reel-check-in.mp4",
+    "render:reel:fast": "remotion render src/index.ts ReelCheckIn out/reel-check-in.mp4 --concurrency=2 --jpeg-quality=80"
   },
   "dependencies": {
     "@remotion/cli": "4.0.471",

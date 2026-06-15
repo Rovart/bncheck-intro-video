@@ -1232,3 +1232,84 @@
 .final-brand {
   z-index: 30;
 }
+
+/* ----------------------------------------------------------------------- */
+/* Reel / short — vertical 1080 x 1920                                     */
+/* ----------------------------------------------------------------------- */
+.reel-root {
+  background: #ffffff;
+  font-family: "Plus Jakarta Sans", "Helvetica Neue", Arial, sans-serif;
+}
+
+.reel-scene {
+  align-items: center;
+  justify-content: center;
+  padding: 0 90px;
+  background: #ffffff;
+}
+
+.reel-headline {
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #111317;
+  font-size: 70px;
+  line-height: 1.24;
+}
+
+.reel-line {
+  display: block;
+  white-space: nowrap;
+}
+
+.reel-word {
+  display: inline-block;
+}
+
+.reel-word + .reel-word {
+  margin-left: 0.32em;
+}
+
+.reel-bold {
+  display: inline-block;
+  font-weight: 800;
+  transform-origin: center bottom;
+}
+
+.reel-typed {
+  position: relative;
+}
+
+.reel-typed-ghost {
+  visibility: hidden;
+}
+
+.reel-typed-visible {
+  position: absolute;
+  left: 0;
+  top: 0;
+  white-space: nowrap;
+}
+
+.reel-caret {
+  display: inline-block;
+  width: 7px;
+  height: 0.86em;
+  margin-left: 0.1em;
+  background: #111317;
+  vertical-align: -0.06em;
+}
+
+.reel-check-svg {
+  transform: translate(-50%, -50%) scale(2.1);
+}
+
+.reel-brand {
+  transform: translate(-50%, -50%) scale(1.45);
+}
+
+.reel-brand strong {
+  color: #111317;
+  font-weight: 700;
+}

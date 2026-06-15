@@ -43,17 +43,17 @@ const scenes = [
   {from: 905, duration: 295},
 ];
 
-const clamp = {
+export const clamp = {
   extrapolateLeft: 'clamp' as const,
   extrapolateRight: 'clamp' as const,
 };
 
-const ease = Easing.out(Easing.cubic);
+export const ease = Easing.out(Easing.cubic);
 
-const fade = (frame: number, start: number, end: number) =>
+export const fade = (frame: number, start: number, end: number) =>
   interpolate(frame, [start, end], [0, 1], {...clamp, easing: ease});
 
-const fadeOut = (frame: number, start: number, end: number) =>
+export const fadeOut = (frame: number, start: number, end: number) =>
   interpolate(frame, [start, end], [1, 0], {...clamp, easing: Easing.in(Easing.cubic)});
 
 const sceneOpacity = (frame: number, duration: number, holdEnd = false) =>
@@ -103,7 +103,7 @@ const TypeText: React.FC<{text: string; start: number; step?: number; className?
   return <span className={className}>{text.slice(0, chars)}</span>;
 };
 
-const BrandReveal: React.FC<{logoStart: number; textStart: number; textEnd: number; textStep?: number; className?: string}> = ({
+export const BrandReveal: React.FC<{logoStart: number; textStart: number; textEnd: number; textStep?: number; className?: string}> = ({
   logoStart,
   textStart,
   textEnd,
@@ -146,7 +146,7 @@ const PortalFloat: React.FC = () => {
   );
 };
 
-const AnimatedCheckSvg: React.FC<{className?: string; delay?: number}> = ({className = '', delay = 0}) => {
+export const AnimatedCheckSvg: React.FC<{className?: string; delay?: number}> = ({className = '', delay = 0}) => {
   const frame = useCurrentFrame();
   const f = Math.max(0, frame - delay);
   const outline = interpolate(f, [0, 12], [0, 345.576], clamp);
